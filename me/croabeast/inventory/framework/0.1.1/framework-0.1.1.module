@@ -1,0 +1,38 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.croabeast.inventory",
+    "module": "framework",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "framework-0.1.1.jar",
+          "url": "framework-0.1.1.jar",
+          "size": 1824903,
+          "sha512": "80b1cf8cbde18568a1b7c2b6b047a44596ee681cad0f06a87b69c52479994353d73dcf7ea4b53bca3637b052df545c5e01756fd3bb424a85fa60f26fde6e1aa2",
+          "sha256": "10b1ad47a80239ad860433dbaa78b66fa17e9818b2fb89ac603bfadfb8e43587",
+          "sha1": "a041b26869fe1ea1d7e260dbbd6709eb9bb826e9",
+          "md5": "d03c4958742f3637b6508b739d825785"
+        }
+      ]
+    }
+  ]
+}
