@@ -26,11 +26,11 @@
         {
           "name": "framework-0.1.1.jar",
           "url": "framework-0.1.1.jar",
-          "size": 1825813,
-          "sha512": "e3b4dc6ec6bb21ec171e62a5a2c02ded8ec5e8811dee5711d6db2dfe100c106f1f670184dedc6f1ebf122aa276f40036ced588e5eb3fad50e45218c5a6315487",
-          "sha256": "a9ac2f1c2ce745b945b012b2985d3b944a96cfc86b8c19d39f325f71a7720cfe",
-          "sha1": "e45d7b718bdb5597e1a5d122a0ff718efccd04c6",
-          "md5": "85c63784464ad96dc1a1125184681ade"
+          "size": 1825973,
+          "sha512": "c9db160a864c4d523c058641d06cda1ce0bafbd322d8277c56faa4221cf43984bb8599339f19dd3a2c065d271f1e4ee04d5d299df4fbb5b04f28e5008b2e1257",
+          "sha256": "70c79a902ca4e957fbecac7a135572cd369c2f641a336f64634d947c5e3d2fbe",
+          "sha1": "78e05aec1b32747166a20c56e70d7a6ff80df781",
+          "md5": "0c6b920223ca6238745668556a794dfe"
         }
       ]
     }
