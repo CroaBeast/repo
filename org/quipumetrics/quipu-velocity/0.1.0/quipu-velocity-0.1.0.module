@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.quipumetrics",
+    "module": "quipu-velocity",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-velocity-0.1.0.jar",
+          "url": "quipu-velocity-0.1.0.jar",
+          "size": 4198,
+          "sha512": "1e5eb6987d9cb48f4c82fdbd8872b5a990c700ea0e0a2ab78deff089dfbf46278f1563f59be1dfb25cd3dbf36f1d0bfc3ceb6a6382ec91fd6d78a523c3793b11",
+          "sha256": "0c8b156f3ddb9d7c5a73448f038bbbc4c6b45fd3bfee0ced867fb05f6765c06d",
+          "sha1": "520e161f3fc640aa5b52bea152a23d00b3c4ba2e",
+          "md5": "2751940078d7d6389b1471d2982bf8de"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-velocity-0.1.0.jar",
+          "url": "quipu-velocity-0.1.0.jar",
+          "size": 4198,
+          "sha512": "1e5eb6987d9cb48f4c82fdbd8872b5a990c700ea0e0a2ab78deff089dfbf46278f1563f59be1dfb25cd3dbf36f1d0bfc3ceb6a6382ec91fd6d78a523c3793b11",
+          "sha256": "0c8b156f3ddb9d7c5a73448f038bbbc4c6b45fd3bfee0ced867fb05f6765c06d",
+          "sha1": "520e161f3fc640aa5b52bea152a23d00b3c4ba2e",
+          "md5": "2751940078d7d6389b1471d2982bf8de"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-velocity-0.1.0-sources.jar",
+          "url": "quipu-velocity-0.1.0-sources.jar",
+          "size": 1857,
+          "sha512": "c38efd935a0d7a24b4a93e15df7cc439b6c552ae681c133397e2f7a8c9fa5112cbb4bf379c9ef28e0d5f7b0934232afb9bca2bcd4260f2d14f42b01ba9cd1cc3",
+          "sha256": "511fcf70ac24916a5830d4e5adbdd15d6285863f8a2f66e14a24e7c04fe2c97f",
+          "sha1": "cfc48de47eea7143a1c60ec041ae1401689fd448",
+          "md5": "630b58d0f254e39ea5c330d1ec6e1568"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-velocity-0.1.0-javadoc.jar",
+          "url": "quipu-velocity-0.1.0-javadoc.jar",
+          "size": 91667,
+          "sha512": "2f20d4c8dbf35286d426d35f930bde0b0562bf75a708ffbb36d38c367884fdd9bec0cd8f7bac35f94b39e411c0152607feb807e0c3248c2b48bd701d6538e6b4",
+          "sha256": "20cca47a32e7212aa218c776c655a4ac2f39298532b51f032329843ecfea3850",
+          "sha1": "16900a0b3f9209d1e442d47204d7a63674b426af",
+          "md5": "5d5242d1d99c0f0a051f6271e20fdb89"
+        }
+      ]
+    }
+  ]
+}

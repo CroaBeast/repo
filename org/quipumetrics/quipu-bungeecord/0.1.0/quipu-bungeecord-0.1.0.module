@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.quipumetrics",
+    "module": "quipu-bungeecord",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-bungeecord-0.1.0.jar",
+          "url": "quipu-bungeecord-0.1.0.jar",
+          "size": 2599,
+          "sha512": "589f38ceefe6ad2e8fb8d77bcfa55bada48475e2486164d3016ea0c852a215aea6f0a41059eb76b389c7222bdc80199d2120d03d005b5d0d06e43f1d6095b523",
+          "sha256": "9cd0b2a708097b3b43f363d6ea64a5b880890fdc05800859a969b3013699f08f",
+          "sha1": "65d9a0cbe7fdbd662e26758103f1a473075eb5f9",
+          "md5": "61038d6e90007f3ddcdac4e8dac53a91"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-bungeecord-0.1.0.jar",
+          "url": "quipu-bungeecord-0.1.0.jar",
+          "size": 2599,
+          "sha512": "589f38ceefe6ad2e8fb8d77bcfa55bada48475e2486164d3016ea0c852a215aea6f0a41059eb76b389c7222bdc80199d2120d03d005b5d0d06e43f1d6095b523",
+          "sha256": "9cd0b2a708097b3b43f363d6ea64a5b880890fdc05800859a969b3013699f08f",
+          "sha1": "65d9a0cbe7fdbd662e26758103f1a473075eb5f9",
+          "md5": "61038d6e90007f3ddcdac4e8dac53a91"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-bungeecord-0.1.0-sources.jar",
+          "url": "quipu-bungeecord-0.1.0-sources.jar",
+          "size": 1563,
+          "sha512": "7581cc4033ca85ee12bf7da73e3799cf2f229065d80ea22d41559dc96fadf5fdd6bb7439d0136c6ad6129462c7d39a380653ff3f10410d11aa3138a8a79b452b",
+          "sha256": "86001cc3816556a434c141c3933481fe0d03093a4595c6bdcc19e0ea6ea5a62a",
+          "sha1": "174bd923cc029ab60a0fecc6df6ebb761830883e",
+          "md5": "e9395a0dd54b5394ee1d17bfcae53f47"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-bungeecord-0.1.0-javadoc.jar",
+          "url": "quipu-bungeecord-0.1.0-javadoc.jar",
+          "size": 91513,
+          "sha512": "491bfe17ed1fc2d5f89580783c7e8e60e2ab0c0991608f6d62a3aa2c2a63efc95d344f8a4388d5e9f0b7bf81ef3125e2877d228aa087b04c8797a93577996a93",
+          "sha256": "9459a6f04fbb3449e6b83b1cd90a8b7736d51d0e447679c50428669808e17617",
+          "sha1": "0640883bfe67c200c0966afc050b3bd4066f4089",
+          "md5": "5e68cd45098c17380838fe1f78d15eb6"
+        }
+      ]
+    }
+  ]
+}

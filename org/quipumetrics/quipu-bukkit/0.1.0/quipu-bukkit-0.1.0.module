@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.quipumetrics",
+    "module": "quipu-bukkit",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-bukkit-0.1.0.jar",
+          "url": "quipu-bukkit-0.1.0.jar",
+          "size": 4505,
+          "sha512": "ddda4bd1f6534471fe8757f41af5fafb68c12f1a57fa9a957eb2f0067bf6a257a8e5a303a30427a68d9bec2b53ee01ff0df9f43e67a3a62c030abf5b12588d15",
+          "sha256": "d55ebf5a46f10f7ae8337de58f52f118b1f33cb7db664c9147190ee826d1077c",
+          "sha1": "69d651ce3af4d7c2eb1454dc9acab5da2a7760e1",
+          "md5": "82c0bae9a4d4762d57ade077aa62a1a6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-bukkit-0.1.0.jar",
+          "url": "quipu-bukkit-0.1.0.jar",
+          "size": 4505,
+          "sha512": "ddda4bd1f6534471fe8757f41af5fafb68c12f1a57fa9a957eb2f0067bf6a257a8e5a303a30427a68d9bec2b53ee01ff0df9f43e67a3a62c030abf5b12588d15",
+          "sha256": "d55ebf5a46f10f7ae8337de58f52f118b1f33cb7db664c9147190ee826d1077c",
+          "sha1": "69d651ce3af4d7c2eb1454dc9acab5da2a7760e1",
+          "md5": "82c0bae9a4d4762d57ade077aa62a1a6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-bukkit-0.1.0-sources.jar",
+          "url": "quipu-bukkit-0.1.0-sources.jar",
+          "size": 2313,
+          "sha512": "6b2afe6972b48aac77f337360031ce1c3e1ce2b014359dd4a0e8d328a963b873c6c55d3608c48dc514cece2a59e7b6c7a9849900cc4d83842f4bb72ed8205beb",
+          "sha256": "892642c3e4b180699df63162dc8184eefda7de1f9e954faf31465b8f32583a92",
+          "sha1": "4e5df34c2d51d2f11c11d991c0ea6d4fa8e0c986",
+          "md5": "45e5f318ceae0d25d073839956dba2e8"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-bukkit-0.1.0-javadoc.jar",
+          "url": "quipu-bukkit-0.1.0-javadoc.jar",
+          "size": 91559,
+          "sha512": "c15ecef09235a2727644437a8a9bd90e4f2f71c42e2fb31a40b8049d3d24b2901cd4d67cfa84e818a5b2462a87e47dbc0e24f33dec51dee346cb5b330a4e8c7f",
+          "sha256": "3e79cd0f03c0b18d0a0dcec2a018776970d770cada47317c2da79174c6d1dd71",
+          "sha1": "d5cb6063f01859111cf7616e761d8ff99f1102e8",
+          "md5": "760180418694868b3a1a0729c7ae269d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.quipumetrics",
+    "module": "quipu-sponge",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-sponge-0.1.0.jar",
+          "url": "quipu-sponge-0.1.0.jar",
+          "size": 4605,
+          "sha512": "fc9c8dbdd684c621a84eef4e526c4b52c9323262cb4a40a4efd906f5e7d0a62817815f07041ef920121555433812109b38263f9da9cc5a01bdc89098b57c48c8",
+          "sha256": "8f4a43419bdcd002ddf3a1690a57f036f16af7008e98b1feac29325c152ea147",
+          "sha1": "9a77f72058ef59c4c49ce824676a1e33c2cff012",
+          "md5": "e97a74d231392d8afe4f45bf84fc2d37"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.quipumetrics",
+          "module": "quipu-core",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "quipu-sponge-0.1.0.jar",
+          "url": "quipu-sponge-0.1.0.jar",
+          "size": 4605,
+          "sha512": "fc9c8dbdd684c621a84eef4e526c4b52c9323262cb4a40a4efd906f5e7d0a62817815f07041ef920121555433812109b38263f9da9cc5a01bdc89098b57c48c8",
+          "sha256": "8f4a43419bdcd002ddf3a1690a57f036f16af7008e98b1feac29325c152ea147",
+          "sha1": "9a77f72058ef59c4c49ce824676a1e33c2cff012",
+          "md5": "e97a74d231392d8afe4f45bf84fc2d37"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-sponge-0.1.0-sources.jar",
+          "url": "quipu-sponge-0.1.0-sources.jar",
+          "size": 2010,
+          "sha512": "61cb6f2dbb6ed4ef20acd6be1dca84d43b12b521ba11856ba34aa5b0f6111d32a080ca5edfee96e5c4179d3e6d6b16efe0c7a18e24a41c6623f2ebde348d73ad",
+          "sha256": "1bba5993afbe41ff84696125c2338cbd951d259fd16cdd20ab9679590d6a5d72",
+          "sha1": "ab81e89ef6e2a1fbf3458a2350c00824812baaf5",
+          "md5": "e784bf52a7f2cda6cf499207d280a3de"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "quipu-sponge-0.1.0-javadoc.jar",
+          "url": "quipu-sponge-0.1.0-javadoc.jar",
+          "size": 91477,
+          "sha512": "a61152746beea713b25d7f4478069c0979294368491a03fecd42920e3d8e19219ef9260f5ea06c881fe2a838de0cced5ca15fb838ffff907d736792cae205063",
+          "sha256": "79606ed6e4094223b4be9c174fd009c8aef253299969b8761dfdf784aaba1ac1",
+          "sha1": "008c8beb2818e712cfe6baee87c1cce14b466a7f",
+          "md5": "23d020bd9311ba9b2e371ba89ad18020"
+        }
+      ]
+    }
+  ]
+}
